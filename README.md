@@ -1,5 +1,5 @@
 # XboxAppIcons
-Game/app icons for the 360Cord RPC, named by title ID.
+Game/app icons for the 360Cord app, named by title ID.
 
 All icons belong to their respective owners.
 
